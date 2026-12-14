@@ -1,0 +1,4 @@
+# Generic synthesis (no PDK yet): run from the project folder
+read_verilog -Irtl rtl/mac_lane.v rtl/mac_array.v rtl/line_buffer.v rtl/filter_core.v rtl/change_detector.v rtl/vision_top.v rtl/vision_chip.v
+synth -top vision_chip -flatten
+tee -o syn/stat.txt stat

@@ -1,0 +1,31 @@
+
+8. Printing statistics.
+
+=== vision_top ===
+
+   Number of wires:               6212
+   Number of wire bits:           8895
+   Number of public wires:         308
+   Number of public wire bits:    2984
+   Number of ports:                 15
+   Number of port bits:            193
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               8272
+     $_ANDNOT_                    1355
+     $_AND_                        278
+     $_DFFE_PN0P_                  131
+     $_DFFE_PP_                   2200
+     $_DFF_PN0_                      4
+     $_DFF_PN1_                      1
+     $_MUX_                       2496
+     $_NAND_                        90
+     $_NOR_                        162
+     $_NOT_                        164
+     $_ORNOT_                      207
+     $_OR_                         348
+     $_XNOR_                       276
+     $_XOR_                        552
+     $scopeinfo                      8
+

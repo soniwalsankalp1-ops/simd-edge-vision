@@ -1,0 +1,31 @@
+
+9. Printing statistics.
+
+=== vision_chip ===
+
+   Number of wires:               4761
+   Number of wire bits:           6496
+   Number of public wires:         210
+   Number of public wire bits:    1937
+   Number of ports:                 15
+   Number of port bits:             54
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               5785
+     $_ANDNOT_                    1300
+     $_AND_                        270
+     $_DFFE_PN0P_                  213
+     $_DFFE_PP_                    960
+     $_DFF_PN0_                      5
+     $_DFF_PN1_                      1
+     $_MUX_                       1316
+     $_NAND_                        85
+     $_NOR_                        161
+     $_NOT_                        163
+     $_ORNOT_                      219
+     $_OR_                         255
+     $_XNOR_                       266
+     $_XOR_                        562
+     $scopeinfo                      9
+

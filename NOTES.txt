@@ -1,0 +1,5 @@
+Status 14 Dec 2026
+- Latest run: runs/RUN_2026-12-13_22-12-33
+- Gate-level sim (tb/tb_vision_chip.v): PASS
+- DRC errors 0, LVS errors 0, setup and hold slack positive
+- Still open: max slew violations 1967 (worst corner), max cap violations 2

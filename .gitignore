@@ -1,0 +1,4 @@
+runs/
+sim*
+config_run*.json
+syn/log.txt
