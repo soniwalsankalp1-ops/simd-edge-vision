@@ -11,7 +11,7 @@ Built with AI assistance.
 - Gate-level functional simulation passes
 
 ## Limitations
-- 282 slew violations remain in slow corners
+- 0 slew violations in all 9 timing corners; 103 fanout violations remain
 - Not ready for fabrication
 
 ## Run the chip test
